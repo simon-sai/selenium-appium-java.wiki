@@ -12,8 +12,7 @@
 
 ## Predefined Steps
 - [Common Steps](https://github.com/simon-sai/selenium-appium-java/wiki/All-Common-Steps)
-- [Tmail web steps](https://github.com/simon-sai/selenium-appium-java/wiki/Tmail-web-steps)
-- [Tmail mobile steps](https://github.com/simon-sai/selenium-appium-java/wiki/Tmail-mobile-steps)
+
 
 ## Testing Env - CI/CD
 - (TBD)
